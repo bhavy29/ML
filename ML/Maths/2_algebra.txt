@@ -1,0 +1,8 @@
+y = mx + b
+         |--> Starting value
+500 daily income
+1000 joining bonus 
+4 days work
+
+y = 500 * 4 + 1000
+y = 3000

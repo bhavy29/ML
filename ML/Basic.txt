@@ -1,0 +1,20 @@
+# Mastering Model Evaluation
+
+1. sklearn Metrics
+2. Regression Metrics
+3. Confusion Metrics
+4. Classification Metrics
+
+
+Accuracy --> correct_pred/total_pred
+Precision --> How many time our machine give right answer
+Recall --> Actual answer - Model's answer
+F1 score --> Smart balance between Precision and Recall
+
+
+# Confusion Metrics
+
+            Actual Pass         Actual Fail
+Pred Pass      TP                   FP
+Pred Fail      FN                   TN
+

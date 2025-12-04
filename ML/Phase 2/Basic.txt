@@ -1,0 +1,22 @@
+Supervised ML 
+- We tarin machine for predict 
+
+Regression:
+- Regression is a type of Machine Learning used to predict a continuous numerical value.
+    1. Linear
+    2. Classification
+          a. Logistic 
+          b. KNN
+          c. Decision Tree Classifier
+
+1. Linear Regression:
+    Steps  
+        1. Find pattern using old data
+        2. Straight Line
+        3. Find answer using line 
+    y = mx + b
+
+2. Classification:
+- Is this email spam or not spam?
+- Is this customer churn or not churn?
+- Is the tumor benign or malignant?

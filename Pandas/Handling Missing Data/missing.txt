@@ -1,0 +1,5 @@
+NaN 
+None(for object data type)
+
+isnull() --> True --> NaN is missing
+             False --> NaN is not missing

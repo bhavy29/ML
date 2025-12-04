@@ -1,0 +1,24 @@
+Mean = Average
+Median = Middle Value ----> if odd then Middle value else avg of 2 middle values
+Mode = Most frq. no.
+
+----------
+
+actual value y_true = Really happend 
+predicated value y_pred = what our model think will happen
+
+----------
+
+% ratio 
+
+Accuracy = (Corrected prediction/Total prediction)*100
+Precision = (True Positive/Total predicated positive)
+Recall = (True Positive/Total actual positive)
+
+p = (part/whole)*100
+ratio = part/whole
+
+----------
+
+class A - 60,61,62,63 ---> Low standard deviation
+class B - 30,70,100   ---> High standard deviation 

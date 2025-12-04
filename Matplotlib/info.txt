@@ -1,0 +1,22 @@
+# Data Visualisation --> Boring data to charts, map etc..
+    1. data science
+    2. health care
+    3. stock market
+    4. education
+    5. business
+
+# Pictures speaks louder than data
+
+# Libraries for Data Visualisation
+    1. Matplotlib
+    2. Seaborn
+    3. Plotly
+    4. Pandas(plot) 
+
+# Matplotlib
+    1. Line graph
+    2. Bar chart
+    3. Pie chart
+    4. Histogram
+    5. Scatter Plot
+    6. Custom 
